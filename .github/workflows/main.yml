@@ -4,10 +4,11 @@ on: [push]
 
 jobs:
   dizer-ola:
-  runs-on: ubuntu-latest
+    runs-on: ubuntu-latest
 
-  steps:
-    - name: Imprime uma mensagem no console
-      run: echo "Olá, Mundo! Está é minha primeira GitHub Action!"
-    - name: Imprime outra mensagem 
-      run: echo "Até a próxima automação!"
+    steps:
+      - name: Imprime uma mensagem no console
+        run: echo "Olá, Mundo! Está é minha primeira GitHub Action!"
+      - name: Imprime outra mensagem 
+        run: echo "Até a próxima automação!"
+  
